@@ -27,6 +27,15 @@
 
 ---
 
-## 📩 Contact
-**Marwa Mahmoud Mohamed** – Senior Software Engineer  
-[LinkedIn](https://www.linkedin.com/in/marwa-mahmoud123) | [Portfolio](https://marwa-mahmoud-sw-eng.vercel.app/)
+## 👤 Contact Information
+
+**Name:** Marwa Mahmoud El-Khatib
+
+**Email:** [marwa.m.elkhatib@outlook.com](mailto:marwa.m.elkhatib@outlook.com)
+
+**Connect with me:**
+
+- LinkedIn: [marwa-mahmoud-elkhatib](https://www.linkedin.com/in/marwa-mahmoud-elkhatib)
+- Portfolio: [marwa-mahmoud-elkhatib.vercel.app](https://marwa-mahmoud-elkhatib.vercel.app/)
+
+---
